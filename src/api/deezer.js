@@ -20,7 +20,7 @@ export const fetchDeezerTracks = async () => {
         {
           method: "GET",
           headers: {
-            "X-RapidAPI-Key": "abbd5606f0msh12937a2a8d7c8e0p1007adjsncdbd39cc52c2",
+            "X-RapidAPI-Key": import.meta.env.VITE_API_KEY,
             "X-RapidAPI-Host": "deezerdevs-deezer.p.rapidapi.com",
           },
         }

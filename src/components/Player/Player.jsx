@@ -28,7 +28,6 @@ function Player() {
   const audioRef = useRef(null);
   const [volume, setVolume] = useState(0.7);
 
-  // 🎵 Play / Pause
   useEffect(() => {
     if (!audioRef.current) return;
 
@@ -43,7 +42,7 @@ function Player() {
     }
   }, [isPlaying, track]);
 
-  // 🎯 FIXED PROGRESS (REAL TIME)
+
   useEffect(() => {
     const audio = audioRef.current;
     if (!audio) return;
